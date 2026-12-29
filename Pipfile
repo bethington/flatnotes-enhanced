@@ -11,7 +11,7 @@ isort = "*"
 
 [packages]
 whoosh = "==2.7.4"
-fastapi = "==0.118.3"
+fastapi = "==0.168.5"
 uvicorn = {extras = ["standard"], version = "==0.37.0"}
 aiofiles = "==25.1.0"
 python-jose = {extras = ["cryptography"], version = "==3.5.0"}
